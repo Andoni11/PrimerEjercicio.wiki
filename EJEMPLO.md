@@ -11,3 +11,9 @@ Welcome to the PrimerEjercicio wiki
 <li>Hondarribia</li>
 <li>Nueva York</li>
 </ol>
+
+<h3>Periodicos deportivos</h3>
+
+[id]: http://www.marca.com  "Marca"
+[id]: https://as.com  "AS"
+[id]: https://www.mundodeportivo.com  "Mundo Deportivo"
