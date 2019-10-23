@@ -4,13 +4,14 @@ Welcome to the PrimerEjercicio wiki
 
 ## Segunda linea
 
-### Tercera linea
+### Ciudades
 
-<ol>
-<li>Irun</li>
-<li>Hondarribia</li>
-<li>Nueva York</li>
-</ol>
+1. Irun
+2. Hondarribia
+3. Nueva York
+
+* Donosti
+* Bilbao
 
 ### Periodicos deportivos
 
@@ -19,7 +20,7 @@ Welcome to the PrimerEjercicio wiki
 [Mundo Deportivo](https://www.mundodeportivo.com) 
 
 
-<p>Esto es un párrafo normal:</p>
+<p>Esto es un parrafo:</p>
 
-<pre><code>Esto es un bloque de código.</code></pre> 
+<pre><code>Esto es un bloque de palabras.</code></pre> 
 
