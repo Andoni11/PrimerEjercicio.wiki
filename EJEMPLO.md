@@ -14,6 +14,6 @@ Welcome to the PrimerEjercicio wiki
 
 <h3>Periodicos deportivos</h3>
 
-[Marca]: http://www.marca.com  "Marca"
-[AS]: https://as.com  "AS"
-[Mundo Deportivo]: https://www.mundodeportivo.com  "Mundo Deportivo"
+[Marca](http://www.marca.com)  
+[AS](https://as.com)  
+[Mundo Deportivo](https://www.mundodeportivo.com)  
